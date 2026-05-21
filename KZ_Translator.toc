@@ -1,8 +1,8 @@
 ﻿## Interface: 11200
-## Title: |cFF2ecc40KZ|r Translator
+## Title: |cFF2ecc40KZ|r Translator |cFFFF6600[Beta]|r
 ## Notes: Traduz termos do WoW do Ingles para PT-BR no chat
 ## Author: Kevinzinho & Antigravity
-## Version: 1.0.0
+## Version: 0.1.0-Beta
 ## SavedVariables: KZT_DB
 
 KZ_TranslatorDict.lua

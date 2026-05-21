@@ -1,4 +1,6 @@
-﻿# KZ Translator
+﻿# KZ Translator [Beta]
+
+> **Aviso:** Este addon esta em fase Beta. O dicionario ainda esta sendo expandido — muitas palavras comuns do ingles ainda nao estao incluidas. Contribuicoes sao bem-vindas!
 
 Addon para **WoW 1.12.1 (Vanilla)** que traduz termos do ingles para **Portugues Brasileiro** em tempo real no chat.
 

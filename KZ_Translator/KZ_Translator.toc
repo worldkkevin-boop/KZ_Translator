@@ -1,0 +1,10 @@
+﻿## Interface: 11200
+## Title: |cFF2ecc40KZ|r Translator
+## Notes: Traduz termos do WoW do Ingles para PT-BR no chat
+## Author: Kevinzinho & Antigravity
+## Version: 1.0.0
+## SavedVariables: KZT_DB
+
+KZ_TranslatorDict.lua
+KZ_TranslatorMenu.lua
+KZ_Translator.lua
